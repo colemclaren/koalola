@@ -11,7 +11,7 @@
     "discord.js": "github:discordjs/discord.js#11.3.2",
     "discord.js-commando": "github:FootsiesPajamies/bot-framework",
     "erlpack": "github:discordapp/erlpack",
-    "express": "^4.16.3",
+    "express": "^4.22.1",
     "filesize": "^4.1.2",
     "fs-extra": "^8.0.1",
     "ftp-deploy": "^2.3.0",
