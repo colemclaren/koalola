@@ -17,7 +17,7 @@
     "ftp-deploy": "^2.3.0",
     "long": "^4.0.0",
     "lzma-native": "^4.0.5",
-    "mathjs": "^5.1.2",
+    "mathjs": "^15.2.0",
     "moment": "^2.24.0",
     "mysql": "^2.15.0",
     "node-fetch": "^2.2.0",
